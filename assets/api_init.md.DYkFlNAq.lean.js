@@ -1,0 +1,1 @@
+import{_ as s,o as a,c as t,a0 as e}from"./chunks/framework.DvTMAbVr.js";const c=JSON.parse('{"title":"模块初始化","description":"","frontmatter":{},"headers":[],"relativePath":"api/init.md","filePath":"api/init.md"}'),n={name:"api/init.md"};function l(p,i,h,d,k,o){return a(),t("div",null,[...i[0]||(i[0]=[e("",18)])])}const g=s(n,[["render",l]]);export{c as __pageData,g as default};

@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as t,a0 as e}from"./chunks/framework.DvTMAbVr.js";const c=JSON.parse('{"title":"输入模拟","description":"","frontmatter":{},"headers":[],"relativePath":"api/input.md","filePath":"api/input.md"}'),n={name:"api/input.md"};function d(h,s,p,l,k,o){return a(),t("div",null,[...s[0]||(s[0]=[e("",41)])])}const E=i(n,[["render",d]]);export{c as __pageData,E as default};

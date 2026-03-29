@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as i,a0 as e}from"./chunks/framework.DvTMAbVr.js";const E=JSON.parse('{"title":"内存分配","description":"","frontmatter":{},"headers":[],"relativePath":"api/alloc.md","filePath":"api/alloc.md"}'),d={name:"api/alloc.md"};function n(l,s,p,h,o,r){return a(),i("div",null,[...s[0]||(s[0]=[e("",19)])])}const k=t(d,[["render",n]]);export{E as __pageData,k as default};
