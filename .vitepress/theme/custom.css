@@ -1,0 +1,83 @@
+:root {
+  --vp-c-brand-1: #7c3aed;
+  --vp-c-brand-2: #6d28d9;
+  --vp-c-brand-3: #5b21b6;
+  --vp-c-brand-soft: rgba(124, 58, 237, 0.14);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+  --vp-home-hero-image-background-image: radial-gradient(ellipse, rgba(124,58,237,0.25) 0%, transparent 70%);
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+/* QQ Nav Button */
+.qq-nav-btn {
+  margin-left: 12px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1.5px solid var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.qq-nav-btn:hover {
+  background: var(--vp-c-brand-1);
+  color: #fff;
+}
+
+/* Hero title sizing */
+.VPHero .name {
+  font-size: 64px !important;
+  line-height: 1.1 !important;
+}
+
+.VPHero .text {
+  font-size: 28px !important;
+  line-height: 1.4 !important;
+  font-weight: 400 !important;
+}
+
+/* Feature cards on homepage */
+.VPFeature {
+  border-radius: 14px !important;
+}
+
+/* API doc styling */
+.api-signature {
+  background: var(--vp-code-block-bg);
+  border-left: 3px solid var(--vp-c-brand-1);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 14px;
+  margin: 16px 0;
+  overflow-x: auto;
+}
+
+.api-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.api-table th {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.api-table td {
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.badge-success { color: #22c55e; font-weight: 600; }
+.badge-info    { color: #3b82f6; font-weight: 600; }
+.badge-warn    { color: #f59e0b; font-weight: 600; }
